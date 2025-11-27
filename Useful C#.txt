@@ -1,0 +1,7 @@
+stack and heap stacks are static heap are dynamic allocation meaning can be done in runtime 
+float and decimal are two different data types 
+example in js 0.1 + 0.2 === 0.3 results in false cause due to float representation it represents the value in binary 
+and the binary conversion might no be precise so 0.1 and 0.2 might result in 0.300000004 so it results in false 
+but in decimal it stores in decimal so no inaccuracies 
+but float is fast but inaccurate decimals are slow but inaccurate  (speed diff due to specialized hardwares)
+

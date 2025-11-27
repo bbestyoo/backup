@@ -1,0 +1,60 @@
+all hook should be place at top of component or before any initial return ...edi inside functional component sano condition check ma return xa bhane example '"" if(!open) return null '"" esto le pailai return garerw yo line paxi ko hooks init huna didaina but hooks should be always created so any hooks xa bhane place it at top of functional component .  Component render bhayeni nabhayeni number of hooks rendered should be same always thats a rule
+
+
+/////////////////////Everest donout//////////////////////
+use react slick or carousel for fade in and out animation appearance
+ORRRR u can also use keyframes and change the background image and add keyframes animation to give fade effect that works as well
+
+for cursor follow make the div transform and translate to cursor path on event listener mouse but sinec it is window.event it applies to all page so fix that by calling window only if the particular div is hovered.
+
+in popup open background scroll is disabled by overflow body hidden throught document target
+
+
+/////////////////////page transitions////////////////////////
+
+so to make the page transitions your gonna need a react router dom and framer motion for animations
+
+first ma route lai routes ma wrap garne ra u pass location and key as location={location} key={location.pathname}  ...else k garxa bhane key makes the react to unmount and mount i.e remove the component from DOM and update it but without the key react doesn't remove the component but it thinks the component instance is same and only change the props passed to the component which changes it content but not the component itself 
+
+RA U WRAP EVERYTHING IN ANIMATEPRESENCE mode="wait" from framer-motion which detects the component mount and unmount from dom  and applies initial and exit animation so it works like that 
+
+ra inside route u wrap every component with pagetransition component like this 
+
+ <Route
+          path="/"
+          element={
+            <PageTransition>
+              <Hero />
+            </PageTransition>
+          }
+        />
+
+
+
+ra INSIDE THE PAGE TRANSITION COMPONENT U RENDER A MOTION.DIV FROM FRAMER MOTION AND APPLY THE ANIMATIONS TO THE DIV AND RENDER THE CHILDREN
+  <motion.div
+        key={location.pathname} // Ensures reanimation on route change
+        initial="hidden"
+        animate="visible"
+        exit="exit"
+        variants={variants}
+        transition={{ duration: 0.5}}
+      >
+        {children}
+      </motion.div>
+  );
+
+
+
+
+
+
+
+
+react helmet for seo optimization
+
+static site for blog sites cause they are all rendered on build time and served instantly even the dynamic routes oines. so easier
+
+text size value rem ma dida leading automatically linxa so fix with leading -[1.2] or less
+
+inline flex with flex wrap doesn't account for equal spaces on flex wrap to fit width so inline flex takes width according to content and wraps

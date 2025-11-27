@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+
+.text-primary {
+  color: #17f700
+}
+
+
+
+.text-outline2 {
+  font-size: 60px;
+  font-weight: bold;
+  color: black;  /* Text color */
+  text-shadow: 
+    1px 1px 0px #17f700,  /* Outline shadow */
+    -1px -1px 0px #17f700,
+    1px -1px 0px #17f700,
+    -1px 1px 0px #17f700,
+    1px 1px 0px #17f700;  /* Multiple shadows for better effect */
+}
+
+.text-aboutus{
+  font-size: 80px;
+  font-weight: bolder;
+  text-transform: uppercase;
+  z-index: 20;
+}
+.text-div{
+  background-color: black;
+  z-index: 20;
+  overflow: hidden;
+}
+.text-aboutus::before{
+  content: "ABOUT ME";
+  color: black;
+  font-size: 80px;
+  font-weight: bolder;
+  text-transform: uppercase;
+  position: absolute ;
+  top: 28% ;
+  left: 15;
+  text-shadow: 
+  1px 1px 0px #17f700,  /* Outline shadow */
+  -1px -1px 0px #17f700,
+  1px -1px 0px #17f700,
+  -1px 1px 0px #17f700,
+  1px 1px 0px #17f700;  
+  z-index: -10;
+  
+}
+
+.text-index {
+  font-size: 60px;
+  font-weight: bold;
+  color: black;  /* Text color */
+  text-shadow: 
+    1px 1px 0px white,  /* Outline shadow */
+    -1px -1px 0px white,
+    1px -1px 0px white,
+    -1px 1px 0px white,
+    1px 1px 0px white;  /* Multiple shadows for better effect */
+}
+
+/* scroller */
+
+.movingTexts::-webkit-scrollbar{
+  display: none;
+  
+}
+.movingTexts h1{
+  white-space: nowrap; /* Prevent text from wrapping */
+  flex-shrink: 0; 
+  animation: moving 5s linear 0s infinite 
+}
+
+@keyframes moving {
+  from{
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-100%)
+  }
+}
+
+
+
+.text-first {
+  color: #17f700;  /* Text color */
+  text-shadow: 
+  3px 3px 0px black,  /* Outline shadow (bottom-right) */
+  -3px -3px 0px black, /* Outline shadow (top-left) */
+  3px -3px 0px black,  /* Outline shadow (top-right) */
+  -3px 3px 0px black,  /* Outline shadow (bottom-left) */
+  3px 3px 0px black;   /* Outline shadow (bottom-right, repeated) */
+}

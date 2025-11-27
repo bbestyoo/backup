@@ -1,0 +1,238 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+@font-face {
+  font-family: 'title';
+  src: url('/fonts/PWYummyDonuts.ttf') format('truetype'), 
+       url('/fonts/batuphat.ttf') format('opentype'); /* Fix format */
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'subtitle';
+  src: url('/fonts/Batuphat.otf') format('opentype'); /* Fix format */
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.slider-container button.slick-arrow.slick-prev {
+  display: hidden;
+  z-index: -10;
+}
+
+/* colors */
+@theme {
+    --color-background: #EDCDDC;
+    --color-title: #F53692;
+    --color-subtitle: #894131;
+    --color-button1: #EC0073E5;
+    --color-button2: #E78831BD;
+}
+/* animation */
+@theme{
+  --animate-upsvg: upsvg 3s infinite ease-in-out;
+  --animate-svg: svg 3s infinite ease-in-out;
+  --animate-spinPause: spinPause 5s infinite ease-in-out;
+  /* --animate-spin-slow: spin 15s linear infinite; */
+  /* --animate-spinCustom: spinCustom 3s ease-in-out infinite;
+  --animate-spinCustom2: spinCustom2 3s ease-in-out infinite;
+  --animate-bounce: bounce 1s infinite; */
+  /* --animate-bounce-spin: bounceSpin 4s infinite ease-in-out; */
+  --animate-spin: Spin 4s infinite linear;
+  --animate-scale-anim: scaleAnim 4s infinite ease-in-out;
+  --animate-fadeInOut: fadeInOut 5s infinite;
+  --animate-fadeInOut2: fadeInOut2 5s infinite;
+  --animate-fadeInOut3: fadeInOut3 5s infinite;
+  --animate-change-background: changeBackgroundColor 5s linear infinite   
+}
+        /* keyframes */
+      
+ @theme{
+    @keyframes upsvg {
+      0%, 40%, 100% {
+        transform: translateY(0px) translateX(0);
+        fill: black;
+      }
+      50% {
+        transform: translateY(-8px) translateX(0);
+        fill: url(#gradient);
+      }
+    }
+
+    @keyframes svg {
+      0%, 40%, 100% {
+        fill: black;
+      }
+      50% {
+        stroke: black;
+        fill: url(#gradient);
+      }
+    }
+    @keyframes changeBackgroundColor {
+      0% { background: #947F70; }
+      10% { background: #947F70; }
+      39% { background: #947F70; }
+      49% { background: #E4DFD8; }
+      69% { background: #E4DFD8; }
+      79% { background: #FE91A0; }
+      99% { background: #FE91A0; }
+      100% { background: #FE91A0; }
+    }
+    @keyframes fadeInOut2 {
+      0%, 100% { opacity: 1; }
+      15% { opacity: 0; }
+      25% { opacity: 0; }
+      50% { opacity: 0; }
+      60% { opacity: 0; }
+      90% { opacity: 1; }
+    }
+    @keyframes fadeInOut3 {
+      0% { opacity: 0; }
+      15% { opacity: 0; }
+      25% { opacity: 0; }
+      69.5% { opacity: 1; }
+      70% { opacity: 1; }
+      75% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    @keyframes fadeInOut {
+      0%, 100% { opacity: 0; }
+      15% { opacity: 1; }
+      25% { opacity: 1; }
+      40% { opacity: 1; }
+      45% { opacity: 0; }
+      80% { opacity: 0; }
+    }
+    @keyframes spinPause {
+      0% {
+        transform: rotate(0deg);
+        background: #813220;
+        animation-timing-function: linear;
+      }
+      10% {
+        transform: rotate(90deg);
+        background: #813220;
+        animation-timing-function: linear;
+      }
+      39% {
+        transform: rotate(90deg);
+        background: #813220;
+        animation-timing-function: linear;
+      }
+      49% {
+        transform: rotate(200deg);
+        background: #69584A;
+        animation-timing-function: linear;
+      }
+      69% {
+        transform: rotate(200deg);
+        background: #69584A;
+        animation-timing-function: linear;
+      }
+      79% {
+        transform: rotate(330deg);
+        background: #A70653;
+        animation-timing-function: linear;
+      }
+      99% {
+        transform: rotate(330deg);
+        background: #A70653;
+        animation-timing-function: linear;
+      }
+      100% {
+        transform: rotate(360deg);
+        background: #A70653;
+        animation-timing-function: linear;
+      }
+    }
+    /* @keyframes spinCustom {
+      0% {
+        transform: rotate(0deg);
+      }
+      50% {
+        transform: rotate(2deg);
+      }
+      100% {
+        transform: rotate(0deg);
+      }
+    }
+    @keyframes spinCustom2 {
+      0% {
+        transform: rotate(0deg);
+      }
+      50% {
+        transform: rotate(-2deg);
+      }
+      100% {
+        transform: rotate(0deg);
+      }
+    } */
+    /* @keyframes bounce {
+      0%, 100% {
+        transform: translateY(-10%);
+        animationTimingFunction: cubic-bezier(0.8, 0, 1, 1);
+      }
+      50% {
+        transform: translateY(0);
+        animationTimingFunction: cubic-bezier(0, 0, 0.2, 1);
+      }
+    } */
+    @keyframes Spin {
+      0% {
+        transform:  rotate(0deg);
+      }
+      50% {
+        transform:  rotate(180deg);
+      }
+      100% {
+        transform:  rotate(360deg);
+      }
+    }
+    /* @keyframes bounceSpin {
+      0% {
+        transform: translateY(-3%) rotate(0deg);
+        animation-timing-function: linear;
+      }
+      50% {
+        transform: translateY(3%) rotate(180deg);
+        animation-timing-function: linear;
+      }
+      100% {
+        transform: translateY(-3%) rotate(360deg);
+        animation-timing-function: linear;
+      }
+    } */
+    @keyframes scaleAnim {
+      0% { transform: scaleX(2); }
+      50% { transform: scaleX(1); }
+      100% { transform: scaleX(2); }
+    }
+    
+  }
+  /* font */
+
+@theme{
+  --font-title: "title", "sans-serif"; 
+    --font-subtitle: "subtitle", "sans-serif"
+}
+
+
+/* homepage flavor carousel buttons */
+
+

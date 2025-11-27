@@ -1,0 +1,13 @@
+technical stuffs
+
+
+caching server caching client caching
+
+caching:
+--write through cache on serverside
+u cache on server so server doesn't have to go to db everytime 
+and when client updates u update the cache then update db then send response back to client which is time consuming
+
+--write back cache on serverside 
+u cache and when client updates u update cache send back response to client and asynchronously update db which can be like immediately or once ever 5 mins so that is efficient asf.
+

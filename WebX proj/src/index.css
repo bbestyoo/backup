@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+
+@font-face {
+    font-family: "asdasdasdasds";
+    src: url("/fonts/itc.woff") format("woff"),
+     url("/fonts/itc.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 400;
+}
+
+body{
+    font-family: "asdasdasdasds";
+}
+
